@@ -50,3 +50,8 @@ Node.js runtime. Telegram SDK, tracker, landing-parts и localStorage остаю
 явно через `npm run deploy:static`. Эта команда использует тот же Worker и домен;
 новый платный сервис не создаётся. CI выполняет static build, lint/typecheck и
 Wrangler dry run без deployment или Cloudflare credentials.
+
+<!-- viiversion-case-library -->
+## Portfolio case
+
+[Product purpose, user journey and engineering evidence](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/true-surf.md) · [All VIIVERSION cases](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md)
