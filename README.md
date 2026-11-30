@@ -31,3 +31,9 @@ npm run deploy
 ```
 
 Демо-заявки и статусы сохраняются только в `localStorage` текущего устройства.
+
+
+<!-- viiversion-case-library -->
+## Portfolio case
+
+[Product purpose, user journey and engineering evidence](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/true-surf.md) · [All VIIVERSION cases](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md)
