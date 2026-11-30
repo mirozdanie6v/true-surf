@@ -32,6 +32,24 @@ npm run deploy
 
 Демо-заявки и статусы сохраняются только в `localStorage` текущего устройства.
 
+## Cloudflare Free: статическая сборка (VII-216)
+
+```bash
+npm run build:static
+npm run preview:static
+```
+
+`out/` содержит предварительно построенный Next.js HTML и исходные public assets.
+`wrangler.static.jsonc` обслуживает их без серверного Worker entrypoint, D1/R2 или
+Node.js runtime. Telegram SDK, tracker, landing-parts и localStorage остаются
+на клиенте. Это устраняет серверный рендеринг из запросов этого приложения.
+Исходный OpenNext config и существующие deploy workflows сохранены для rollback;
+отдельный pinned workflow `true-surf-app` этим изменением не затрагивается.
+
+После интеграционной проверки переключение существующего `true-surf` выполняется
+явно через `npm run deploy:static`. Эта команда использует тот же Worker и домен;
+новый платный сервис не создаётся. CI выполняет static build, lint/typecheck и
+Wrangler dry run без deployment или Cloudflare credentials.
 
 <!-- viiversion-case-library -->
 ## Portfolio case
